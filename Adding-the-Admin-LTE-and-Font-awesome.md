@@ -29,4 +29,9 @@ npm run watch
 npm install --save-dev @fortawesome/fontawesome-free
 
 ```
+9. Edit the default sidebar user name in the master.blade.php to
+```
+          {{Auth::user()->name}}
+
+```
 
